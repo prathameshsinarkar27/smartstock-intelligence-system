@@ -4,6 +4,8 @@
 
 SmartStock combines data engineering, financial analytics, machine learning, NLP, explainable AI, generative AI, and retrieval-augmented generation (RAG) into one end-to-end platform. It helps users analyze stocks, understand market sentiment, evaluate risk, receive AI-generated research summaries, and interact with a company's actual annual report through natural language.
 
+🔗 **Live Demo:** [smartstock-app.onrender.com](https://smartstock-app.onrender.com)
+
 ---
 
 ## Features
