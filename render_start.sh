@@ -1,5 +1,7 @@
+
 #!/bin/sh
+set -e
 
-python -m src.rag.rag_pipeline ingest-all
+echo "Starting SmartStock API..."
 
-exec uvicorn src.api.main:app --host 0.0.0.0 --port "$PORT"
+exec uvicorn src.api.main:app --host 0.0.0.0 --port "${PORT:-8000}"
